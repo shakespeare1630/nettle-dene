@@ -1,7 +1,7 @@
 # Prompt image to Three.js
 
-The miner asks the competition witness for Three.js drafts, renders them against the prompt image, rebuilds the
-strongest from an ordered part list over several rounds and returns a single module within the per-prompt limits.
+The miner asks the competition witness for Three.js drafts, renders them against the prompt image, keeps slanted long
+objects at the photo's angle and refines the strongest with a photo-matching checklist within the budget.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
